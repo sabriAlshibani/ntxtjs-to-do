@@ -28,15 +28,15 @@ const TaskItem = ({
           {title}
         </h2>
         <div className="flex items-center gap-2">
-          <Button variant="update" onClick={onUpdate}>
-            <SquarePen className="w-4 h-4" />
-          </Button>
           <input
             type="checkbox"
             checked={isCompleted}
             onChange={(e) => setIsCompleted(e.target.checked)}
             className="p-4 border-gray-600 w-6 h-6"
           />
+          <Button variant="update" onClick={onUpdate}>
+            <SquarePen className="w-4 h-4" />
+          </Button>
           <Button variant="delete" onClick={onDelete}>
             <Trash2 className="w-4 h-4" />
           </Button>

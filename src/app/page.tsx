@@ -92,7 +92,7 @@ export default function Home() {
       </div>
 
       {tasks.length > 0 && (
-        <div className="mt-8 w-1/2 mx-auto space-y-4">
+        <div className="mt-8 w-full mx-auto grid grid-cols-1 md:grid-cols-2 gap-2">
           {tasks.map((t) => (
             <TaskItem
               key={t.id}
